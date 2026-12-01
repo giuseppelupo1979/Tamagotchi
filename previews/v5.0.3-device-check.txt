@@ -1,0 +1,2 @@
+UI TEST OK: restart, adoption, tea, remote deduplication, managed snapshots, in-flight protection, sequential local care, stale generation, vacation, profile isolation; real saves unchanged
+

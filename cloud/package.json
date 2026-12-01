@@ -1,0 +1,14 @@
+{
+  "name": "tamagotchi-cloud",
+  "version": "5.1.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test test.mjs online.test.mjs"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "web-push": "^3.6.7"
+  }
+}

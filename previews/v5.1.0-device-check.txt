@@ -1,0 +1,10 @@
+TAMAGOTCHI 5.1.0 ready; time=offline; save=OK; heap=112772; view=2; selected=2; copy=A; seq=413; off=pause
+wifi=6 cloud=0 version=5.1.0 ota=Nessun aggiornamento in corso
+pet=1 species=Coniglio name=Luna adopted=1 age_min=238 food=92 joy=97 clean=100 energy=97 health=100 alive=1 sleeping=0
+pet=2 species=Dinosauro name=Coco adopted=1 age_min=235 food=99 joy=100 clean=95 energy=68 health=100 alive=1 sleeping=1
+UI TEST OK: restart, adoption, tea, Palermo walk and cancellation, remote deduplication, managed snapshots, in-flight protection, sequential local care, stale generation, vacation, profile isolation; real saves unchanged
+TAMAGOTCHI 5.1.0 ready; time=NTP; save=OK; heap=110556; view=2; selected=2; copy=A; seq=413; off=pause
+wifi=3 cloud=0 version=5.1.0 ota=Nessun aggiornamento in corso
+pet=1 species=Coniglio name=Luna adopted=1 age_min=238 food=92 joy=97 clean=100 energy=97 health=100 alive=1 sleeping=0
+pet=2 species=Dinosauro name=Coco adopted=1 age_min=235 food=99 joy=100 clean=95 energy=68 health=100 alive=1 sleeping=1
+

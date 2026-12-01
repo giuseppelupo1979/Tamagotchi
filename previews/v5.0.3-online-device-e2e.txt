@@ -1,0 +1,7 @@
+PASS real ESP32: account adoption downloaded to device
+PASS real ESP32: web food=100 energy=94 received
+PASS real ESP32: local bath uploaded, clean=100 energy=91
+PASS repeated local baths: energy 91 -> 88 -> 85
+PASS real ESP32: reconnection preserves cloud game
+Restored original Luna/Coco NVS and device credential
+Deleted temporary public test account and its backups

@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#7857e6" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="icon.svg" />
+    <link rel="apple-touch-icon" href="icon-192.png" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="online.css" />
+    <title>Tamagotchi fatto in casa</title>
+  </head>
+  <body>
+    <main>
+      <header>
+        <a href="./">← Il mondo Tamagotchi</a
+        ><span class="eyebrow">UN PICCOLO MONDO, INSIEME</span>
+        <h1>Tamagotchi<br /><em>fatto in casa.</em></h1>
+        <p>
+          Un progetto di <strong>Giuseppe Lupo</strong>.<br />Le tue coccole
+          arrivano anche da lontano.
+        </p>
+      </header>
+      <section id="welcome" class="card">
+        <div id="accountWelcome">
+          <span class="eyebrow">LA TUA STORIA COMINCIA QUI</span>
+          <h2>Un amico tutto tuo.</h2>
+          <p>
+            Entra nel tuo piccolo mondo, oppure creane uno. Due cuccioli, dieci
+            personaggi e tutte le coccole che vuoi.
+          </p>
+          <div class="auth-tabs" role="group" aria-label="Accesso">
+            <button data-auth="login">Accedi</button
+            ><button data-auth="register">Crea account</button
+            ><button data-auth="recover">Recupera</button>
+          </div>
+          <form id="authForm">
+            <label
+              >Il tuo nickname<input
+                id="username"
+                autocomplete="username"
+                minlength="3"
+                maxlength="24"
+                pattern="[A-Za-z0-9_\-]{3,24}"
+                required
+                placeholder="Es. esploratore_luna" /></label
+            ><label id="recoveryInputLabel" hidden
+              >Codice di recupero<input
+                id="recoveryInput"
+                autocomplete="off"
+                maxlength="100" /></label
+            ><label
+              >Password <span id="passwordHint"></span
+              ><input
+                id="password"
+                type="password"
+                autocomplete="current-password"
+                maxlength="128"
+                required /></label
+            ><label id="termsLabel" hidden class="terms"
+              ><input id="terms" type="checkbox" /> Sono maggiorenne e gestisco
+              questo account, anche se a giocare è un bambino. Ho letto
+              <a href="privacy.html" target="_blank">dati e condizioni</a
+              >.</label
+            ><button id="authSubmit">Entra nel tuo mondo ↗</button>
+            <p id="authError" role="alert"></p>
+          </form>
+          <p class="auth-note">
+            Niente email. Conserva il codice di recupero che riceverai creando
+            l’account.
+          </p>
+        </div>
+        <div id="qrHelp">
+          <h3>Hai già un dispositivo?</h3>
+          <p>
+            Apri <b>Menu → Wi-Fi e controllo remoto</b> sul dispositivo. Scegli
+            i permessi e inquadra il QR per collegare questo telefono.
+          </p>
+          <form id="pairform" hidden>
+            <label
+              >Nome di questo telefono<input
+                id="phoneName"
+                maxlength="35"
+                value="Il mio telefono"
+                autocomplete="off" /></label
+            ><button>Collega il telefono</button>
+          </form>
+          <p id="pairStatus"></p>
+        </div>
+      </section>
+      <section id="game" hidden>
+        <div class="connection">
+          <span id="online">Collegamento…</span><small id="updated"></small>
+        </div>
+        <nav id="profiles" aria-label="Cuccioli"></nav>
+        <section id="adoption" class="card" hidden>
+          <span class="eyebrow">IL PRIMO INCONTRO</span>
+          <h2>Scegli il tuo nuovo amico</h2>
+          <p>Prima un musetto, poi un nome. E comincia la vostra storia.</p>
+          <form id="adoptForm">
+            <div id="adoptSpecies" class="adopt-grid"></div>
+            <label>Come lo chiami?<select id="adoptName"></select></label
+            ><button id="adoptSubmit">Benvenuto a casa ♡</button>
+          </form>
+        </section>
+        <article class="card petcard">
+          <div class="pethead">
+            <div>
+              <p id="species" class="eyebrow"></p>
+              <h2 id="petname"></h2>
+            </div>
+            <span id="age" class="badge"></span>
+          </div>
+          <canvas
+            id="pet"
+            width="480"
+            height="330"
+            aria-label="Il tuo cucciolo animato"
+          ></canvas>
+          <p id="mood"></p>
+          <div id="stats"></div>
+          <details class="energy-guide">
+            <summary>Come cambia l’energia?</summary>
+            <p>
+              Pappa +4 · Bagno −3 · Minigioco −8 · Tè +3 · Palermo −6. Il sonno recupera 1
+              punto ogni minuto; da sveglio perdi 1 punto ogni 12 minuti. Il
+              massimo è 100. Le coccole non cambiano l’energia. La pausa vacanze
+              ferma tutto.
+            </p>
+          </details>
+          <div id="actions">
+            <button data-action="feed">🍎 Pappa</button
+            ><button data-action="wash">🫧 Bagno</button
+            ><button data-action="sleep" id="sleep">🌙 Nanna</button
+            ><button data-action="heal">🩺 Cura</button
+            ><button data-action="cuddle">♡ Coccole</button
+            ><button id="tea">☕ Tè all’alba</button>
+            <button id="palermo">☀️ Usciamo a Palermo</button>
+          </div>
+          <div class="minigames">
+            <button data-game="stars">✦ Stelle</button
+            ><button data-game="bubbles">◯ Bolle</button
+            ><button data-game="jump">↟ Salti</button>
+          </div>
+        </article>
+        <section class="card">
+          <h2>Avvisi e momenti di calma</h2>
+          <p>
+            Su iPhone aggiungi prima questa pagina alla schermata Home e aprila
+            da lì per attivare le notifiche.
+          </p>
+          <button id="push">Attiva notifiche su questo telefono</button>
+          <form id="prefs">
+            <label
+              ><input type="checkbox" id="notifyEnabled" /> Avvisa quando serve
+              una cura</label
+            ><label
+              >Soglia dei bisogni
+              <input id="threshold" type="number" min="5" max="40" value="20"
+            /></label>
+            <div class="row">
+              <label
+                >Silenzio dalle
+                <input
+                  id="quietStart"
+                  type="number"
+                  min="0"
+                  max="23"
+                  value="22" /></label
+              ><label
+                >Alle
+                <input id="quietEnd" type="number" min="0" max="23" value="8"
+              /></label>
+            </div>
+            <small
+              >Massimo un avviso per bisogno, cucciolo e telefono ogni 6 ore.
+              Orario italiano.</small
+            ><button>Salva preferenze</button>
+          </form>
+        </section>
+        <section id="parent" class="card" hidden>
+          <h2>La tua casa</h2>
+          <button id="vacation">Pausa vacanze</button>
+          <p>
+            La pausa ferma i bisogni di entrambi i cuccioli anche con il
+            dispositivo acceso.
+          </p>
+          <details>
+            <summary>Telefoni autorizzati</summary>
+            <div id="family"></div>
+            <p>
+              Per aggiungerne uno, genera un nuovo QR sul dispositivo scegliendo
+              genitore, cucciolo 1 o cucciolo 2.
+            </p>
+          </details>
+          <details>
+            <summary>Backup e recupero</summary>
+            <p>
+              Copie automatiche ogni 15 minuti, fino a 192 copie. Prima di
+              ripristinare conserva una copia recente: il ripristino riguarda
+              entrambi i cuccioli.
+            </p>
+            <button id="backup">Salva una copia adesso</button
+            ><select id="backups" aria-label="Backup disponibili"></select>
+            <div class="row">
+              <button id="download">Scarica copia</button
+              ><button id="restore" class="secondary">Ripristina copia</button>
+            </div>
+            <label
+              >Importa un backup salvato<input
+                id="import"
+                type="file"
+                accept="application/json,.json"
+            /></label>
+          </details>
+          <details>
+            <summary>Aggiornamenti e nuova partita</summary>
+            <p id="firmware"></p>
+            <p>
+              Durante un aggiornamento lascia il dispositivo alimentato.
+              L’immagine viene verificata prima dell’avvio.
+            </p>
+            <button id="ota">Installa aggiornamento Wi-Fi</button
+            ><button id="reset" class="danger">
+              Ricomincia con questo cucciolo
+            </button>
+          </details>
+        </section>
+        <section id="accountSettings" class="card" hidden>
+          <h2>Dal browser alla scrivania</h2>
+          <p>
+            Collega un ESP32 compatibile alla tua partita. Puoi giocare online
+            anche quando è spento.
+          </p>
+          <div id="hardwareList"></div>
+          <button id="createHardware">Prepara collegamento ESP32</button>
+          <p id="syncNotice"></p>
+          <a href="guida.html" target="_blank">Istruzioni e download ↗</a>
+          <details>
+            <summary>Il tuo account e i tuoi dati</summary>
+            <p id="accountName"></p>
+            <p>
+              Conserva il codice di recupero in un posto sicuro. Dal menu Backup
+              puoi scaricare una copia della partita.
+            </p>
+            <button id="deleteAccount" class="danger">
+              Elimina account e partite
+            </button>
+          </details>
+        </section>
+        <button id="logout" class="quiet">Scollega questo telefono</button>
+      </section>
+      <footer>
+        Il tuo piccolo mondo, nel browser e sul dispositivo.<br /><a
+          href="privacy.html"
+          >Dati e condizioni</a
+        >
+        · <a href="./">Scopri il progetto</a>
+      </footer>
+    </main>
+    <dialog id="deleteDialog">
+      <h2>Elimina il tuo account</h2>
+      <p>
+        Account, entrambi i cuccioli e i backup saranno eliminati. Scarica prima
+        ciò che vuoi conservare.
+      </p>
+      <form id="deleteForm">
+        <label
+          >Password di conferma<input
+            type="password"
+            id="deletePassword"
+            autocomplete="current-password"
+            required
+            maxlength="128" /></label
+        ><button type="submit" class="danger">Elimina definitivamente</button
+        ><button type="button" id="cancelDelete" class="secondary">
+          Annulla
+        </button>
+        <p id="deleteError" role="alert"></p>
+      </form>
+    </dialog>
+    <dialog id="recoveryDialog">
+      <h2>La chiave del tuo piccolo mondo.</h2>
+      <p>
+        Salva questo codice: è l’unico modo per recuperare l’accesso se
+        dimentichi la password. Non condividerlo.
+      </p>
+      <code id="recoveryCode"></code
+      ><button id="downloadRecovery">Scarica il codice</button
+      ><button id="savedRecovery">L’ho conservato, iniziamo ♡</button>
+    </dialog>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <dialog id="activity">
+      <h2 id="activityTitle"></h2>
+      <p id="walkPlace" class="walk-place" hidden></p>
+      <canvas id="play" width="480" height="360"></canvas>
+      <p id="activityStatus"></p>
+      <button id="activityAction"></button
+      ><button id="activityClose" class="quiet">Torna al cucciolo</button>
+    </dialog>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

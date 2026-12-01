@@ -1,0 +1,19 @@
+build/
+backups/
+*.env
+.DS_Store
+work/
+previews/*.ppm
+.playwright-cli/
+output/playwright/
+
+cloud/node_modules/
+cloud/data/
+.deploy/
+*-PRIVATO.json
+__pycache__/
+
+# Materiale privato, resta solo in locale
+AGENTS.md
+linkedin/
+assets/splash-privato/

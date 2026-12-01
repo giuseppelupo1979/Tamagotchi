@@ -1,0 +1,9 @@
+TAMAGOTCHI 5.1.1 ready; time=offline; save=OK; heap=111572; view=2; selected=2; copy=B; seq=436; off=pause
+wifi=3 cloud=0 version=5.1.1 ota=Nessun aggiornamento in corso
+pet=1 species=Coniglio name=Luna adopted=1 age_min=246 food=90 joy=96 clean=99 energy=96 health=100 alive=1 sleeping=0
+pet=2 species=Dinosauro name=Coco adopted=1 age_min=243 food=98 joy=99 clean=94 energy=72 health=100 alive=1 sleeping=1
+TAMAGOTCHI 5.1.1 ready; time=NTP; save=OK; heap=111308; view=2; selected=2; copy=B; seq=436; off=pause
+wifi=3 cloud=0 version=5.1.1 ota=Nessun aggiornamento in corso
+pet=1 species=Coniglio name=Luna adopted=1 age_min=246 food=90 joy=96 clean=99 energy=96 health=100 alive=1 sleeping=0
+pet=2 species=Dinosauro name=Coco adopted=1 age_min=243 food=98 joy=99 clean=94 energy=72 health=100 alive=1 sleeping=1
+

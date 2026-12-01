@@ -1,0 +1,25 @@
+TAMAGOTCHI 5.1.2 ready; time=NTP; save=OK; heap=60444; view=6; selected=2; copy=B; seq=1214; off=pause
+wifi=3 cloud=1 version=5.1.2 ota=Nessun aggiornamento in corso
+pet=1 species=Draghetto name=Kiki adopted=1 age_min=263 food=91 joy=100 clean=99 energy=57 health=100 alive=1 sleeping=1
+pet=2 species=Volpe name=Milo adopted=1 age_min=359 food=100 joy=100 clean=99 energy=72 health=100 alive=1 sleeping=1
+
+TAMAGOTCHI 5.1.2 ready; time=NTP; save=OK; heap=59752; view=6; selected=2; copy=B; seq=1214; off=pause
+wifi=3 cloud=1 version=5.1.2 ota=Nessun aggiornamento in corso
+pet=1 species=Draghetto name=Kiki adopted=1 age_min=263 food=91 joy=100 clean=99 energy=57 health=100 alive=1 sleeping=1
+pet=2 species=Volpe name=Milo adopted=1 age_min=359 food=100 joy=100 clean=99 energy=72 health=100 alive=1 sleeping=1
+
+TAMAGOTCHI 5.1.2 ready; time=NTP; save=OK; heap=109468; view=13; selected=2; copy=B; seq=1214; off=pause
+wifi=3 cloud=1 version=5.1.2 ota=Nessun aggiornamento in corso
+pet=1 species=Draghetto name=Kiki adopted=1 age_min=263 food=91 joy=100 clean=99 energy=57 health=100 alive=1 sleeping=1
+pet=2 species=Volpe name=Milo adopted=1 age_min=359 food=100 joy=100 clean=99 energy=72 health=100 alive=1 sleeping=1
+
+TAMAGOTCHI 5.1.2 ready; time=NTP; save=OK; heap=110652; view=6; selected=2; copy=B; seq=1214; off=pause
+wifi=3 cloud=1 version=5.1.2 ota=Nessun aggiornamento in corso
+pet=1 species=Draghetto name=Kiki adopted=1 age_min=263 food=91 joy=100 clean=99 energy=57 health=100 alive=1 sleeping=1
+pet=2 species=Volpe name=Milo adopted=1 age_min=359 food=100 joy=100 clean=99 energy=72 health=100 alive=1 sleeping=1
+
+TAMAGOTCHI 5.1.2 ready; time=NTP; save=OK; heap=110652; view=2; selected=2; copy=A; seq=1215; off=pause
+wifi=3 cloud=1 version=5.1.2 ota=Nessun aggiornamento in corso
+pet=1 species=Draghetto name=Kiki adopted=1 age_min=264 food=91 joy=100 clean=98 energy=58 health=100 alive=1 sleeping=1
+pet=2 species=Volpe name=Milo adopted=1 age_min=360 food=99 joy=99 clean=98 energy=73 health=100 alive=1 sleeping=1
+
